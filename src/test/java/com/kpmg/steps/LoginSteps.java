@@ -4,7 +4,7 @@ import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
-public class Demo1Steps {
+public class LoginSteps {
 
 	@Given("user have browser with application")
 	public void user_have_browser_with_application() {
