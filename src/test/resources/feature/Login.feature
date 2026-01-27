@@ -12,7 +12,7 @@ I would like to access the employee dashboard
     When user enter username as "Admin"
     And user enter password as "admin123"
     And user click on login
-    Then user should get access to dashboard with header "dashboard"
+    Then user should get access to dashboard with header "Dashboard"
 
   @invalid
   Scenario Outline: InvalidLogin

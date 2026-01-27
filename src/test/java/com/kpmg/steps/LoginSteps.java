@@ -21,7 +21,7 @@ public class LoginSteps {
 
 	@Given("user have browser with application")
 	public void user_have_browser_with_application() {
-
+		login.waitForApplicationNetworkIdle();
 	}
 
 	@When("user enter username as {string}")

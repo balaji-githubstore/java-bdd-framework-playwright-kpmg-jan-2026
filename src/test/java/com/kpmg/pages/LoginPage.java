@@ -3,6 +3,7 @@ package com.kpmg.pages;
 import com.kpmg.base.AutomationHooks;
 import com.kpmg.base.PlaywrightKeywords;
 import com.microsoft.playwright.Page;
+import com.microsoft.playwright.options.LoadState;
 
 public class LoginPage extends PlaywrightKeywords {
 
@@ -16,6 +17,10 @@ public class LoginPage extends PlaywrightKeywords {
 	public LoginPage(AutomationHooks hooks) {
 		super(hooks.page);
 		this.page = hooks.page;
+	}
+
+	public void waitForApplicationNetworkIdle() {
+		page.waitForLoadState(LoadState.NETWORKIDLE);
 	}
 
 	public void enterUsername(String username) {
