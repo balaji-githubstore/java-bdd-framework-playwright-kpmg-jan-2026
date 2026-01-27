@@ -5,10 +5,13 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
 		features = {"src/test/resources/feature"}
-		,glue = {"com.kpmg.steps"}
-		//,dryRun = true
+		,glue = {"com.kpmg.steps","com.kpmg.base"}
+//		,dryRun = true
+//		,publish = true
+		,plugin = {"html:target/cucumber-report.html","pretty"}
+		,tags = "@valid"
 		)
 
-public class RunnerTest extends AbstractTestNGCucumberTests{
+public class RunnerTest extends AbstractTestNGCucumberTests {
 
 }

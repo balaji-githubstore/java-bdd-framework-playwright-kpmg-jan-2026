@@ -1,5 +1,9 @@
 package com.kpmg.steps;
 
+import com.kpmg.base.AutomationHooks;
+import com.microsoft.playwright.Page.WaitForNavigationOptions;
+import com.microsoft.playwright.options.WaitUntilState;
+
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -8,17 +12,17 @@ public class LoginSteps {
 
 	@Given("user have browser with application")
 	public void user_have_browser_with_application() {
-		System.out.println("given");
+
 	}
 
 	@When("user enter username as {string}")
 	public void user_enter_username_as(String username) {
-		System.out.println("when" + username);
+		AutomationHooks.page.locator("xpath=//input[@name='username']").fill(username);
 	}
 
 	@When("user enter password as {string}")
 	public void user_enter_password_as(String password) {
-		System.out.println("when" + password);
+		AutomationHooks.page.locator("xpath=//input[@name='password']").fill(password);
 	}
 
 	@When("user click on login")
