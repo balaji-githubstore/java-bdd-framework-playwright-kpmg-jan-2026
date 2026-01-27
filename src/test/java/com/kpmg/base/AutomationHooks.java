@@ -12,8 +12,11 @@ import io.cucumber.java.Before;
 public class AutomationHooks {
 
 	private Playwright playwright;
-	public static Page page;
+	public Page page;
 
+	/**
+	 * Runs before each Scenario
+	 */
 	@Before
 	public void beforeScenario() {
 		playwright = Playwright.create();
@@ -23,6 +26,9 @@ public class AutomationHooks {
 		page.navigate("https://opensource-demo.orangehrmlive.com");
 	}
 
+	/**
+	 * Runs after each Scenario
+	 */
 	@After
 	public void endScenario() {
 		playwright.close();

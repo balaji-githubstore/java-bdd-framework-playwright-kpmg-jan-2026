@@ -9,6 +9,12 @@ import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
 
 public class LoginSteps {
+	
+	private AutomationHooks hooks;
+	public LoginSteps(AutomationHooks hooks)
+	{
+		this.hooks=hooks;
+	}
 
 	@Given("user have browser with application")
 	public void user_have_browser_with_application() {
@@ -17,12 +23,12 @@ public class LoginSteps {
 
 	@When("user enter username as {string}")
 	public void user_enter_username_as(String username) {
-		AutomationHooks.page.locator("xpath=//input[@name='username']").fill(username);
+		this.hooks.page.locator("xpath=//input[@name='username']").fill(username);
 	}
 
 	@When("user enter password as {string}")
 	public void user_enter_password_as(String password) {
-		AutomationHooks.page.locator("xpath=//input[@name='password']").fill(password);
+		hooks.page.locator("xpath=//input[@name='password']").fill(password);
 	}
 
 	@When("user click on login")
