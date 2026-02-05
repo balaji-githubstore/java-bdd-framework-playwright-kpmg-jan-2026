@@ -1,8 +1,10 @@
+@employee @regression
 Feature: Employee
 In order to manage the employee records
 as a user
 I want to add, edit, delete employee details 
 
+	@ignore  @smoke
   Scenario Outline: AddValidEmployee
     Given user have browser with application
     When user enter username as "<username>"

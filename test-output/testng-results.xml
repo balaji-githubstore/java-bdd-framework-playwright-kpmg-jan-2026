@@ -2,26 +2,126 @@
 <testng-results ignored="0" total="0" passed="0" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
+<<<<<<< HEAD
   <suite started-at="2026-01-27T10:22:26 IST" name="Default suite" finished-at="2026-01-27T10:22:26 IST" duration-ms="520">
+=======
+  <suite started-at="2026-01-27T12:24:01 IST" name="Default suite" finished-at="2026-01-27T12:25:06 IST" duration-ms="65117">
+>>>>>>> branch 'master' of https://github.com/balaji-githubstore/java-bdd-framework-playwright-kpmg-jan-2026.git
     <groups>
       <group name="cucumber">
-        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@31190526]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
+<<<<<<< HEAD
     <test started-at="2026-01-27T10:22:26 IST" name="Default test" finished-at="2026-01-27T10:22:26 IST" duration-ms="520">
+=======
+    <test started-at="2026-01-27T12:24:01 IST" name="Default test" finished-at="2026-01-27T12:25:06 IST" duration-ms="65117">
+>>>>>>> branch 'master' of https://github.com/balaji-githubstore/java-bdd-framework-playwright-kpmg-jan-2026.git
       <class name="com.kpmg.runner.RunnerTest">
+<<<<<<< HEAD
         <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.kpmg.runner.RunnerTest@31190526]" started-at="2026-01-27T10:22:26 IST" name="setUpClass" finished-at="2026-01-27T10:22:26 IST" duration-ms="479" status="PASS">
+=======
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:01 IST" name="setUpClass" finished-at="2026-01-27T12:24:04 IST" duration-ms="2380" status="PASS">
+>>>>>>> branch 'master' of https://github.com/balaji-githubstore/java-bdd-framework-playwright-kpmg-jan-2026.git
           <params>
             <param index="0">
               <value>
+<<<<<<< HEAD
                 <![CDATA[org.testng.TestRunner@72bd06ca]]>
+=======
+                <![CDATA[org.testng.TestRunner@2416a51]]>
+>>>>>>> branch 'master' of https://github.com/balaji-githubstore/java-bdd-framework-playwright-kpmg-jan-2026.git
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
+<<<<<<< HEAD
         <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.kpmg.runner.RunnerTest@31190526]" started-at="2026-01-27T10:22:26 IST" name="tearDownClass" finished-at="2026-01-27T10:22:26 IST" duration-ms="15" status="PASS">
+=======
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-27T12:25:05 IST" duration-ms="60610" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AddValidEmployee"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Employee"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-27T12:25:06 IST" duration-ms="62497" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["ValidLogin"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-27T12:24:59 IST" duration-ms="54805" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["AddValidEmployee"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Employee"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-27T12:25:04 IST" duration-ms="60214" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["InvalidLogin"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:24:04 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-01-27T12:25:04 IST" duration-ms="60401" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["InvalidLogin"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Login"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.kpmg.runner.RunnerTest@477b4cdf]" started-at="2026-01-27T12:25:06 IST" name="tearDownClass" finished-at="2026-01-27T12:25:06 IST" duration-ms="53" status="PASS">
+>>>>>>> branch 'master' of https://github.com/balaji-githubstore/java-bdd-framework-playwright-kpmg-jan-2026.git
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->
